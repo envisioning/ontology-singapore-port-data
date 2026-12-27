@@ -790,6 +790,19 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Consolidation is on track without disrupting Singapore's 44.66M TEU scale: Tuas Port surpassed 25M cumulative TEUs in under four years, Finger 3 northern berths reclamation finished in November, and Phase 2 groundbreaking added 21 automated berths ahead of 2027 city-terminal closure.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261120-tuas-phase2-groundbreaking",
+        "sig-20261110-tuas-phase2-finger3",
+        "sig-20260806-tuas-25m-teus",
+        "sig-20261215-gemini-fewer-calls"
+      ],
+      "flip_conditions": [
+        "Automated yard crane or AGV integration glitches slow Tuas berth productivity during the 2027 relocation of Tanjong Pagar, Keppel, and Brani terminals.",
+        "A sudden Q1 2027 Suez Canal return triggers simultaneous vessel bunching that exceeds Tuas and Pasir Panjang transfer capacity."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -802,6 +815,19 @@
       ],
       "min_verified_signals": 3,
       "max_signal_age_days": 365,
+      "current_answer": "Methanol and LNG/bio-methane are already entering commercial scale—backed by 2026–2030 methanol licences, LNG FSU licensing, and SLNG bio-methane infrastructure—while ethanol has moved to world-first SIMOPS and ammonia remains in TR 148 standards and ZETA trials.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261014-lng-fsu-biomethane-ethanol",
+        "sig-20261017-ethanol-bunkering-simops",
+        "sig-20261014-tr148-ammonia-code",
+        "sig-20261207-mpa-usgbc-ethanol-mou"
+      ],
+      "flip_conditions": [
+        "IMO fails again to adopt a global carbon price in October 2027, stalling commercial offtake for green methanol and ammonia beyond corridor pilots.",
+        "MPA issues commercial ammonia bunkering licences following successful ZETA trials, shifting ammonia from testing to routine port operations."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -814,6 +840,18 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "The EASE grant (up to S$250,000 per electric vessel starting January 2027) directly lowers early-adopter capex and has SSA backing, but closing the gap for 1,600+ craft by 2030 still hinges on parallel pier power-grid upgrades and multi-pathway biofuel options.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20261014-ease-electric-harbour-craft",
+        "sig-20261110-pacific-env-ease-grant",
+        "sig-20261029-ssa-harbour-craft-pathways"
+      ],
+      "flip_conditions": [
+        "Fewer than 15% of new harbour craft orders in 2027–2028 utilize EASE grants due to pier charging bottlenecks or vessel financing costs.",
+        "Dedicated high-capacity pier charging hubs deploy ahead of schedule and battery-electric hull costs fall enough to drive majority fleet orders."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -826,10 +864,191 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Crossing 4,008 monthly bunker calls (5.31M tonnes in October) alongside ongoing Strait of Hormuz rerouting is tightening Singapore Strait anchorages, making digitalPORT@SG just-in-time arrivals, OCEANS-X APIs, and the MPA (Amendment) Bill cyber/autonomy regime essential to preserve turnaround times.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261117-bunker-calls-4000",
+        "sig-20261217-hormuz-not-normal",
+        "sig-20261022-mpa-amendment-bill",
+        "sig-20261201-hapag-suez-return"
+      ],
+      "flip_conditions": [
+        "Q1 2027 Suez Canal normalization reduces Cape-diversion bunker spikes and relieves anchorage congestion below 3,500 monthly calls.",
+        "A major navigational collision, cyber outage, or anchorage wait-time surge forces MPA to cap simultaneous bunkering windows in the Singapore Strait."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     }
   ],
   "measures": [
+    {
+      "metric": "alt_fuel_bunkers",
+      "label": "Alternative marine fuels",
+      "group": "Alternative marine fuel sales, per year",
+      "value": 1.35,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "off-bunkering",
+      "as_of": "2024-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-posts-record-port-performance-in-2025-and-develops-future-readiness-through-industry-collaborations-for-2026",
+      "visibility": "public"
+    },
+    {
+      "metric": "alt_fuel_bunkers",
+      "label": "Alternative marine fuels",
+      "group": "Alternative marine fuel sales, per year",
+      "value": 1.95,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "off-bunkering",
+      "as_of": "2025-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-posts-record-port-performance-in-2025-and-develops-future-readiness-through-industry-collaborations-for-2026",
+      "visibility": "public"
+    },
+    {
+      "metric": "monthly_bunker_calls",
+      "label": "Monthly bunker vessel calls (record)",
+      "group": "Bunkering activity & Tuas scale",
+      "value": 4000,
+      "status": "actual",
+      "unit": "calls/month",
+      "node_id": "anchorages-bunker",
+      "as_of": "2026-11-17",
+      "source": "https://en.portnews.ru/news/399685/",
+      "visibility": "public"
+    },
+    {
+      "metric": "tuas_cumulative_teu",
+      "label": "Tuas Port cumulative throughput",
+      "group": "Bunkering activity & Tuas scale",
+      "value": 25,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "tuas-port",
+      "as_of": "2026-08-06",
+      "source": "https://www.singaporepsa.com/2026/08/06/tuas-port-marks-25-million-teus-as-psa-singapore-advances-the-future-of-port-operations/",
+      "visibility": "public"
+    },
+    {
+      "metric": "container_teu",
+      "label": "Container throughput",
+      "group": "Containers in million TEU, per year",
+      "value": 28.4,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-transshipment",
+      "as_of": "2010-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "container_teu",
+      "label": "Container throughput",
+      "group": "Containers in million TEU, per year",
+      "value": 29.9,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-transshipment",
+      "as_of": "2011-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "container_teu",
+      "label": "Container throughput",
+      "group": "Containers in million TEU, per year",
+      "value": 31.6,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-transshipment",
+      "as_of": "2012-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "container_teu",
+      "label": "Container throughput",
+      "group": "Containers in million TEU, per year",
+      "value": 32.6,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-transshipment",
+      "as_of": "2013-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "container_teu",
+      "label": "Container throughput",
+      "group": "Containers in million TEU, per year",
+      "value": 33.9,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-transshipment",
+      "as_of": "2014-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "container_teu",
+      "label": "Container throughput",
+      "group": "Containers in million TEU, per year",
+      "value": 30.9,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-transshipment",
+      "as_of": "2015-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "container_teu",
+      "label": "Container throughput",
+      "group": "Containers in million TEU, per year",
+      "value": 30.9,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-transshipment",
+      "as_of": "2016-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "container_teu",
+      "label": "Container throughput",
+      "group": "Containers in million TEU, per year",
+      "value": 33.7,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-transshipment",
+      "as_of": "2017-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "container_teu",
+      "label": "Container throughput",
+      "group": "Containers in million TEU, per year",
+      "value": 36.6,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-transshipment",
+      "as_of": "2018-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "container_teu",
+      "label": "Container throughput",
+      "group": "Containers in million TEU, per year",
+      "value": 37.2,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-transshipment",
+      "as_of": "2019-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
     {
       "metric": "container_teu",
       "label": "Container throughput",
@@ -900,6 +1119,126 @@
       "node_id": "off-transshipment",
       "as_of": "2025-12-31",
       "source": "https://www.mpa.gov.sg/media-centre/details/singapore-posts-record-port-performance-in-2025-and-develops-future-readiness-through-industry-collaborations-for-2026",
+      "visibility": "public"
+    },
+    {
+      "metric": "bunker_sales",
+      "label": "Total bunker sales",
+      "group": "Marine fuel sold in million tonnes, per year",
+      "value": 40.9,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "off-bunkering",
+      "as_of": "2010-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "bunker_sales",
+      "label": "Total bunker sales",
+      "group": "Marine fuel sold in million tonnes, per year",
+      "value": 43.2,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "off-bunkering",
+      "as_of": "2011-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "bunker_sales",
+      "label": "Total bunker sales",
+      "group": "Marine fuel sold in million tonnes, per year",
+      "value": 42.7,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "off-bunkering",
+      "as_of": "2012-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "bunker_sales",
+      "label": "Total bunker sales",
+      "group": "Marine fuel sold in million tonnes, per year",
+      "value": 42.7,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "off-bunkering",
+      "as_of": "2013-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "bunker_sales",
+      "label": "Total bunker sales",
+      "group": "Marine fuel sold in million tonnes, per year",
+      "value": 42.4,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "off-bunkering",
+      "as_of": "2014-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "bunker_sales",
+      "label": "Total bunker sales",
+      "group": "Marine fuel sold in million tonnes, per year",
+      "value": 45.2,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "off-bunkering",
+      "as_of": "2015-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "bunker_sales",
+      "label": "Total bunker sales",
+      "group": "Marine fuel sold in million tonnes, per year",
+      "value": 48.6,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "off-bunkering",
+      "as_of": "2016-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "bunker_sales",
+      "label": "Total bunker sales",
+      "group": "Marine fuel sold in million tonnes, per year",
+      "value": 50.6,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "off-bunkering",
+      "as_of": "2017-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "bunker_sales",
+      "label": "Total bunker sales",
+      "group": "Marine fuel sold in million tonnes, per year",
+      "value": 49.8,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "off-bunkering",
+      "as_of": "2018-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "bunker_sales",
+      "label": "Total bunker sales",
+      "group": "Marine fuel sold in million tonnes, per year",
+      "value": 47.5,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "off-bunkering",
+      "as_of": "2019-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
       "visibility": "public"
     },
     {
@@ -978,6 +1317,126 @@
       "metric": "vessel_arrival_gt",
       "label": "Vessel arrivals",
       "group": "Vessel arrival tonnage in billion GT, per year",
+      "value": 1.92,
+      "status": "actual",
+      "unit": "billion GT",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2010-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "vessel_arrival_gt",
+      "label": "Vessel arrivals",
+      "group": "Vessel arrival tonnage in billion GT, per year",
+      "value": 2.12,
+      "status": "actual",
+      "unit": "billion GT",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2011-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "vessel_arrival_gt",
+      "label": "Vessel arrivals",
+      "group": "Vessel arrival tonnage in billion GT, per year",
+      "value": 2.25,
+      "status": "actual",
+      "unit": "billion GT",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2012-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "vessel_arrival_gt",
+      "label": "Vessel arrivals",
+      "group": "Vessel arrival tonnage in billion GT, per year",
+      "value": 2.33,
+      "status": "actual",
+      "unit": "billion GT",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2013-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "vessel_arrival_gt",
+      "label": "Vessel arrivals",
+      "group": "Vessel arrival tonnage in billion GT, per year",
+      "value": 2.37,
+      "status": "actual",
+      "unit": "billion GT",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2014-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "vessel_arrival_gt",
+      "label": "Vessel arrivals",
+      "group": "Vessel arrival tonnage in billion GT, per year",
+      "value": 2.5,
+      "status": "actual",
+      "unit": "billion GT",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2015-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "vessel_arrival_gt",
+      "label": "Vessel arrivals",
+      "group": "Vessel arrival tonnage in billion GT, per year",
+      "value": 2.66,
+      "status": "actual",
+      "unit": "billion GT",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2016-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "vessel_arrival_gt",
+      "label": "Vessel arrivals",
+      "group": "Vessel arrival tonnage in billion GT, per year",
+      "value": 2.8,
+      "status": "actual",
+      "unit": "billion GT",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2017-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "vessel_arrival_gt",
+      "label": "Vessel arrivals",
+      "group": "Vessel arrival tonnage in billion GT, per year",
+      "value": 2.79,
+      "status": "actual",
+      "unit": "billion GT",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2018-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "vessel_arrival_gt",
+      "label": "Vessel arrivals",
+      "group": "Vessel arrival tonnage in billion GT, per year",
+      "value": 2.85,
+      "status": "actual",
+      "unit": "billion GT",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2019-12-31",
+      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-s-2019-maritime-performance",
+      "visibility": "public"
+    },
+    {
+      "metric": "vessel_arrival_gt",
+      "label": "Vessel arrivals",
+      "group": "Vessel arrival tonnage in billion GT, per year",
       "value": 2.9,
       "status": "actual",
       "unit": "billion GT",
@@ -1047,51 +1506,267 @@
       "visibility": "public"
     },
     {
-      "metric": "alt_fuel_bunkers",
-      "label": "Alternative marine fuels",
-      "group": "Alternative marine fuel sales, per year",
-      "value": 1.35,
+      "metric": "seaborne_cargo",
+      "label": "Total seaborne cargo",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 575.85,
       "status": "actual",
       "unit": "million tonnes",
-      "node_id": "off-bunkering",
+      "node_id": "mpa",
+      "as_of": "2015-12-31",
+      "source": "https://data.gov.sg/datasets/d_8ab8d71a6bf44097889dd6a3b4258928/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "seaborne_cargo",
+      "label": "Total seaborne cargo",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 593.3,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "mpa",
+      "as_of": "2016-12-31",
+      "source": "https://data.gov.sg/datasets/d_8ab8d71a6bf44097889dd6a3b4258928/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "seaborne_cargo",
+      "label": "Total seaborne cargo",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 627.69,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "mpa",
+      "as_of": "2017-12-31",
+      "source": "https://data.gov.sg/datasets/d_8ab8d71a6bf44097889dd6a3b4258928/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "seaborne_cargo",
+      "label": "Total seaborne cargo",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 630.13,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "mpa",
+      "as_of": "2018-12-31",
+      "source": "https://data.gov.sg/datasets/d_8ab8d71a6bf44097889dd6a3b4258928/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "seaborne_cargo",
+      "label": "Total seaborne cargo",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 626.52,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "mpa",
+      "as_of": "2019-12-31",
+      "source": "https://data.gov.sg/datasets/d_8ab8d71a6bf44097889dd6a3b4258928/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "seaborne_cargo",
+      "label": "Total seaborne cargo",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 590.74,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "mpa",
+      "as_of": "2020-12-31",
+      "source": "https://data.gov.sg/datasets/d_8ab8d71a6bf44097889dd6a3b4258928/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "seaborne_cargo",
+      "label": "Total seaborne cargo",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 599.64,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "mpa",
+      "as_of": "2021-12-31",
+      "source": "https://data.gov.sg/datasets/d_8ab8d71a6bf44097889dd6a3b4258928/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "seaborne_cargo",
+      "label": "Total seaborne cargo",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 578.22,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "mpa",
+      "as_of": "2022-12-31",
+      "source": "https://data.gov.sg/datasets/d_8ab8d71a6bf44097889dd6a3b4258928/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "seaborne_cargo",
+      "label": "Total seaborne cargo",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 592.01,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "mpa",
+      "as_of": "2023-12-31",
+      "source": "https://data.gov.sg/datasets/d_8ab8d71a6bf44097889dd6a3b4258928/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "seaborne_cargo",
+      "label": "Total seaborne cargo",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 622.91,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "mpa",
       "as_of": "2024-12-31",
-      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-posts-record-port-performance-in-2025-and-develops-future-readiness-through-industry-collaborations-for-2026",
+      "source": "https://data.gov.sg/datasets/d_8ab8d71a6bf44097889dd6a3b4258928/view",
       "visibility": "public"
     },
     {
-      "metric": "alt_fuel_bunkers",
-      "label": "Alternative marine fuels",
-      "group": "Alternative marine fuel sales, per year",
-      "value": 1.95,
+      "metric": "seaborne_cargo",
+      "label": "Total seaborne cargo",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 614.34,
       "status": "actual",
       "unit": "million tonnes",
-      "node_id": "off-bunkering",
+      "node_id": "mpa",
       "as_of": "2025-12-31",
-      "source": "https://www.mpa.gov.sg/media-centre/details/singapore-posts-record-port-performance-in-2025-and-develops-future-readiness-through-industry-collaborations-for-2026",
+      "source": "https://data.gov.sg/datasets/d_8ab8d71a6bf44097889dd6a3b4258928/view",
       "visibility": "public"
     },
     {
-      "metric": "monthly_bunker_calls",
-      "label": "Monthly bunker vessel calls (record)",
-      "group": "Bunkering activity & Tuas scale",
-      "value": 4000,
+      "metric": "ship_calls",
+      "label": "Vessel arrivals (>75 GT)",
+      "group": "Sea-going ships per year",
+      "value": 132922,
       "status": "actual",
-      "unit": "calls/month",
-      "node_id": "anchorages-bunker",
-      "as_of": "2026-11-17",
-      "source": "https://en.portnews.ru/news/399685/",
+      "unit": "ships",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2015-12-31",
+      "source": "https://data.gov.sg/datasets/d_b0c64c019b252698a9f1a222dcf9e0a6/view",
       "visibility": "public"
     },
     {
-      "metric": "tuas_cumulative_teu",
-      "label": "Tuas Port cumulative throughput",
-      "group": "Bunkering activity & Tuas scale",
-      "value": 25,
+      "metric": "ship_calls",
+      "label": "Vessel arrivals (>75 GT)",
+      "group": "Sea-going ships per year",
+      "value": 138998,
       "status": "actual",
-      "unit": "million TEU",
-      "node_id": "tuas-port",
-      "as_of": "2026-08-06",
-      "source": "https://www.singaporepsa.com/2026/08/06/tuas-port-marks-25-million-teus-as-psa-singapore-advances-the-future-of-port-operations/",
+      "unit": "ships",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2016-12-31",
+      "source": "https://data.gov.sg/datasets/d_b0c64c019b252698a9f1a222dcf9e0a6/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_calls",
+      "label": "Vessel arrivals (>75 GT)",
+      "group": "Sea-going ships per year",
+      "value": 145147,
+      "status": "actual",
+      "unit": "ships",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2017-12-31",
+      "source": "https://data.gov.sg/datasets/d_b0c64c019b252698a9f1a222dcf9e0a6/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_calls",
+      "label": "Vessel arrivals (>75 GT)",
+      "group": "Sea-going ships per year",
+      "value": 140768,
+      "status": "actual",
+      "unit": "ships",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2018-12-31",
+      "source": "https://data.gov.sg/datasets/d_b0c64c019b252698a9f1a222dcf9e0a6/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_calls",
+      "label": "Vessel arrivals (>75 GT)",
+      "group": "Sea-going ships per year",
+      "value": 138297,
+      "status": "actual",
+      "unit": "ships",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2019-12-31",
+      "source": "https://data.gov.sg/datasets/d_b0c64c019b252698a9f1a222dcf9e0a6/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_calls",
+      "label": "Vessel arrivals (>75 GT)",
+      "group": "Sea-going ships per year",
+      "value": 96857,
+      "status": "actual",
+      "unit": "ships",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2020-12-31",
+      "source": "https://data.gov.sg/datasets/d_b0c64c019b252698a9f1a222dcf9e0a6/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_calls",
+      "label": "Vessel arrivals (>75 GT)",
+      "group": "Sea-going ships per year",
+      "value": 87233,
+      "status": "actual",
+      "unit": "ships",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2021-12-31",
+      "source": "https://data.gov.sg/datasets/d_b0c64c019b252698a9f1a222dcf9e0a6/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_calls",
+      "label": "Vessel arrivals (>75 GT)",
+      "group": "Sea-going ships per year",
+      "value": 100807,
+      "status": "actual",
+      "unit": "ships",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2022-12-31",
+      "source": "https://data.gov.sg/datasets/d_b0c64c019b252698a9f1a222dcf9e0a6/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_calls",
+      "label": "Vessel arrivals (>75 GT)",
+      "group": "Sea-going ships per year",
+      "value": 121403,
+      "status": "actual",
+      "unit": "ships",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2023-12-31",
+      "source": "https://data.gov.sg/datasets/d_b0c64c019b252698a9f1a222dcf9e0a6/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_calls",
+      "label": "Vessel arrivals (>75 GT)",
+      "group": "Sea-going ships per year",
+      "value": 125918,
+      "status": "actual",
+      "unit": "ships",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2024-12-31",
+      "source": "https://data.gov.sg/datasets/d_b0c64c019b252698a9f1a222dcf9e0a6/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_calls",
+      "label": "Vessel arrivals (>75 GT)",
+      "group": "Sea-going ships per year",
+      "value": 131821,
+      "status": "actual",
+      "unit": "ships",
+      "node_id": "mpa-marine-ops",
+      "as_of": "2025-12-31",
+      "source": "https://data.gov.sg/datasets/d_b0c64c019b252698a9f1a222dcf9e0a6/view",
       "visibility": "public"
     }
   ],
@@ -2870,7 +3545,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-25T23:30:54.847Z",
+  "built_at": "2026-12-26T19:20:16.506Z",
   "implications": [
     {
       "id": "imp-ammonia-trials-validation",
@@ -2910,6 +3585,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Crossing 4,000 monthly bunker calls tightens anchorage capacity and increases the operational urgency of digitalPORT@SG just-in-time scheduling.",
+      "belief_delta": "Previously assumed Singapore's anchorages had ample headroom for record fuel volumes; breaching 4,000 monthly bunker calls shifts just-in-time scheduling from an efficiency upgrade to a capacity necessity.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -2924,6 +3600,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Up to S$250,000 per electric vessel narrows the upfront cost gap and accelerates bankable charging demand at Singapore piers.",
+      "belief_delta": "Previously viewed harbour craft electrification as stalled by a vessel-versus-charger chicken-and-egg deadlock; up to S$250,000 per vessel under EASE creates bankable early demand for pier charging.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -2982,6 +3659,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Gemini Cooperation cutting 10% of direct port calls rewards ultra-reliable mega-hubs like Tuas with higher transshipment concentration.",
+      "belief_delta": "Previously viewed alliance reshuffles as neutral for Asian transshipment shares; Gemini cutting 10% of direct port calls actively funnels more relay volume into high-reliability mega-hubs like Tuas.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -2996,6 +3674,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "A Q1 2027 return to Suez Canal transits could normalize Asia-Europe sailing times and ease peak anchorage bunching while moderating Cape-diversion bunker spikes.",
+      "belief_delta": "Previously planned for extended Cape of Good Hope routings to sustain elevated Singapore bunker stems; Hapag-Lloyd's Q1 2027 Suez target could normalize sailing times and moderate diversion-driven fuel spikes.",
       "time_horizon": "0-12m",
       "confidence": "medium",
       "status": "accepted"
@@ -3010,6 +3689,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Persistent Hormuz disruption sustains elevated energy-trade rerouting and irregular bunker call spikes in Singapore waters.",
+      "belief_delta": "Previously expected Gulf energy-shipping disruptions to fade before year-end; persistent Strait of Hormuz friction confirms irregular bunker spikes and rerouting will extend into 2027.",
       "time_horizon": "0-12m",
       "confidence": "medium",
       "status": "accepted"
@@ -3024,6 +3704,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Another one-year IMO Net-Zero Framework delay removes near-term global carbon-price tailwinds, leaving green corridors and regional rules to carry early fuel demand.",
+      "belief_delta": "Previously anticipated a global IMO carbon price would accelerate alternative-fuel adoption from 2027; MEPC 85 adjournment leaves bilateral green corridors to carry commercial fuel demand alone.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3052,6 +3733,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Retaining #1 Leading Maritime City reinforces Singapore's ability to attract shipping groups and green-fuel suppliers despite global trade fragmentation.",
+      "belief_delta": "Previously worried trade fragmentation could erode Singapore's maritime hub primacy; a seventh straight #1 Leading Maritime City ranking confirms durable ecosystem pull across finance, law, and bunkering.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3095,6 +3777,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "Statutory cybersecurity powers over port IT/OT systems and autonomous craft raise compliance requirements while enabling safe commercial autonomy.",
+      "belief_delta": "Previously governed maritime cybersecurity and autonomous craft through guidelines and sandboxes; the MPA (Amendment) Bill 2026 establishes binding statutory powers over port IT/OT and autonomous operations.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3165,6 +3848,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Dedicated Ro-Ro vehicle transhipment capacity with MOL diversifies Singapore's cargo base beyond pure container relay.",
+      "belief_delta": "Previously viewed PSA Singapore's growth almost exclusively through container transshipment; launching a joint-venture Ro-Ro terminal with MOL anchors a dedicated Southeast Asian automotive relay hub.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3236,6 +3920,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Breaking ground on 21 deep-water Phase Two berths locks in post-2028 automated mega-vessel capacity toward the 65M TEU master plan.",
+      "belief_delta": "Previously treated post-2028 Tuas capacity expansion as a planning horizon; breaking ground on 21 deep-water Phase Two berths commits capital and schedule toward the 65M TEU master plan.",
       "time_horizon": "3-5y",
       "confidence": "high",
       "status": "accepted"
@@ -3251,6 +3936,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Completing Finger 3 northern berths reclamation de-risks the 2027 city-terminal relocation and expands automated deep-water capacity.",
+      "belief_delta": "Previously saw schedule risk in closing legacy city terminals on time in 2027; completing Finger 3 northern berths reclamation materially de-risks the physical handover.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3265,6 +3951,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Direct alignment with U.S. bioethanol producers broadens Singapore's scalable low-carbon fuel supply options beyond constrained green methanol.",
+      "belief_delta": "Previously framed Singapore's low-carbon marine fuel roadmap almost entirely around methanol, LNG, and ammonia; partnering with U.S. bioethanol producers opens a scalable fourth fuel pathway.",
       "time_horizon": "1-3y",
       "confidence": "medium",
       "status": "accepted"
@@ -3277,13 +3964,31 @@
   "audit": [],
   "gaps": {
     "org_id": "org:singapore-port",
-    "checked_at": "2026-12-25T23:30:54.789Z",
+    "checked_at": "2026-12-26T19:20:16.457Z",
     "gaps": [
       {
         "kind": "unlinked_challenge",
         "severity": "high",
         "entity_id": "chg-goal-decarb",
         "message": "Challenge 'Reach net-zero harbour craft and port emissions by 2050' (chg-goal-decarb) has zero linked implications."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "alt_fuel_bunkers",
+        "message": "Measure 'Alternative marine fuels' (alt_fuel_bunkers) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "monthly_bunker_calls",
+        "message": "Measure 'Monthly bunker vessel calls (record)' (monthly_bunker_calls) is stale (> 14 days since 2026-11-17)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "tuas_cumulative_teu",
+        "message": "Measure 'Tuas Port cumulative throughput' (tuas_cumulative_teu) is stale (> 14 days since 2026-08-06)."
       },
       {
         "kind": "stale_measure",
@@ -3306,20 +4011,14 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "alt_fuel_bunkers",
-        "message": "Measure 'Alternative marine fuels' (alt_fuel_bunkers) is stale (> 14 days since 2025-12-31)."
+        "entity_id": "seaborne_cargo",
+        "message": "Measure 'Total seaborne cargo' (seaborne_cargo) is stale (> 14 days since 2025-12-31)."
       },
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "monthly_bunker_calls",
-        "message": "Measure 'Monthly bunker vessel calls (record)' (monthly_bunker_calls) is stale (> 14 days since 2026-11-17)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "tuas_cumulative_teu",
-        "message": "Measure 'Tuas Port cumulative throughput' (tuas_cumulative_teu) is stale (> 14 days since 2026-08-06)."
+        "entity_id": "ship_calls",
+        "message": "Measure 'Vessel arrivals (>75 GT)' (ship_calls) is stale (> 14 days since 2025-12-31)."
       }
     ]
   },
@@ -3328,6 +4027,44 @@
     "issues": []
   },
   "edition": "public",
+  "compare_family": "Ports",
+  "compare_peers": [
+    {
+      "slug": "netherlands-port-of-rotterdam",
+      "name": "Port of Rotterdam Authority",
+      "country": "Netherlands",
+      "href": "/compare/singapore-port/netherlands-port-of-rotterdam",
+      "brief_href": "/compare/singapore-port/netherlands-port-of-rotterdam/brief"
+    },
+    {
+      "slug": "belgium-antwerp-bruges",
+      "name": "Port of Antwerp-Bruges",
+      "country": "Belgium",
+      "href": "/compare/singapore-port/belgium-antwerp-bruges",
+      "brief_href": "/compare/singapore-port/belgium-antwerp-bruges/brief"
+    },
+    {
+      "slug": "germany-hamburg",
+      "name": "Port of Hamburg (HPA & HHLA)",
+      "country": "Germany",
+      "href": "/compare/singapore-port/germany-hamburg",
+      "brief_href": "/compare/singapore-port/germany-hamburg/brief"
+    },
+    {
+      "slug": "us-port-of-la",
+      "name": "Port of Los Angeles",
+      "country": "United States",
+      "href": "/compare/singapore-port/us-port-of-la",
+      "brief_href": "/compare/singapore-port/us-port-of-la/brief"
+    },
+    {
+      "slug": "uae-jebel-ali",
+      "name": "Port of Jebel Ali (DP World)",
+      "country": "United Arab Emirates",
+      "href": "/compare/singapore-port/uae-jebel-ali",
+      "brief_href": "/compare/singapore-port/uae-jebel-ali/brief"
+    }
+  ],
   "research": {
     "tech:autonomous-mobile-robots-5ee03d0c-82d8-4238-9656-91dfb30a0014": {
       "level": 9,
@@ -3565,6 +4302,68 @@
             "url": "https://www.techtarget.com/ai/feature/Autonomous-warehouse-drones-streamline-inventory-control",
             "title": "Autonomous warehouse drones streamline inventory control"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2015,
+          "statement": "Deloitte predicts that in 2015, the active base of non-military drones costing $200 or more should exceed one million units for the first time.",
+          "verdict": "ungradable",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2015-002"
+        },
+        {
+          "year": 2015,
+          "statement": "Drones",
+          "verdict": "recycled",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2016-059"
+        },
+        {
+          "year": 2020,
+          "statement": "Drones",
+          "verdict": "persisted",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-182"
+        },
+        {
+          "year": 2021,
+          "statement": "Drones have seen unprecedented market growth and rapid adoption across various industries, thanks to lower costs, easier manufacturing, and their effectiveness in a wide range of use cases.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-369"
+        },
+        {
+          "year": 2022,
+          "statement": "The global drone market continues to see unprecedented rise, and is expected to grow from a $15 billion market in 2020 to more than $90 billion by 2030, bolstered by its wide-ranging applications in defense, public safety, agriculture, weather monitoring, and enterprises.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-364"
+        },
+        {
+          "year": 2023,
+          "statement": "Airborne and seaborne drones can monitor previously inaccessible areas to obtain data to feed into forecasting models.",
+          "verdict": "faded",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-666"
         }
       ]
     },
@@ -4732,6 +5531,18 @@
             "title": "White Martins lança primeira planta de hidrogênio verde do Sudeste"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Hydrogen has always been an intriguing possible replacement for fossil fuels.",
+          "verdict": "miss",
+          "about": {
+            "title": "Green hydrogen",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2021-006"
+        }
       ]
     },
     "tech:grid-forming-inverters-046bb48b-2274-4444-a159-6f5ed0a9f1f4": {
@@ -4862,6 +5673,40 @@
           "source": {
             "url": "https://en.globes.co.il/en/article-1001250393",
             "title": "Rafael to sell 6 anti-drone systems to UK"
+          }
+        }
+      ]
+    },
+    "tech:maritime-domain-awareness-c3c69678-72ff-4cc1-bca4-7a3d33d971b3": {
+      "level": 7,
+      "explainer": "maritime-domain-awareness",
+      "explainer_text": {
+        "headline": "A ship with its transponder off can still show up on satellite radar.",
+        "caption": "Comparing radar contacts with AIS broadcasts picks out the silent vessel, so agencies can send assets to it instead of relying on broad patrols."
+      },
+      "description": [
+        "Maritime domain awareness combines orbital radar and optical imaging, radio-frequency geolocation, AIS tracking, and autonomous ocean sensors to monitor shipping lanes, exclusive economic zones, and seabed infrastructure.",
+        "Essential for naval security, coast-guard enforcement, maritime insurance, and environmental protection, AI correlation platforms now automatically flag AIS spoofing, ship-to-ship transfers, and suspicious loitering over undersea cables."
+      ],
+      "history": [
+        {
+          "level": 5,
+          "reached_on": "2005-02",
+          "event": "The US Coast Guard tested the Hawkeye command and control platform, which fuses shore-based and at-sea sensor data, at four ports: Charleston, Miami, Newport News and San Diego.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://route-fifty.com/digital-government/2005/02/it-systems-paint-detailed-picture-of-us-waterways/305353",
+            "title": "IT systems paint detailed picture of U.S. waterways"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2006-06",
+          "event": "Hampton Roads Joint Harbor Operations Center, run jointly by the US Coast Guard and US Navy, tested BAE Systems SeeCoast, which fuses radar tracks, video and AIS. The centre opened on 2006-03-24 per MarineLink, which I could not open.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://route-fifty.com/digital-government/2006/06/dhs-special-report-coast-guard-fine-tunes-its-harbor-watch/289588",
+            "title": "DHS Special Report | Coast Guard Fine-Tunes Its Harbor Watch"
           }
         }
       ]
@@ -5197,6 +6042,18 @@
             "url": "https://imarest.org/resource/rotor-sails-put-a-new-spin-on-flettner.html",
             "title": "Rotor sails put a new spin on Flettner"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "With shipping being such a large part of global trade, many ships are looking to reduce their carbon footprint due to new carbon efficiency regulations.",
+          "verdict": null,
+          "about": {
+            "title": "Ocean",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-351"
         }
       ]
     },
@@ -5889,6 +6746,83 @@
         }
       ]
     },
+    "tech:fully-automated-ports-07bf82a8-30c9-406f-9104-9ad1d418ff06": {
+      "level": 9,
+      "explainer": "smart-ports-and-automated-terminals",
+      "explainer_text": {
+        "headline": "One software system directs every move, from the ship to a chosen slot in the stack.",
+        "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
+      },
+      "description": [
+        "As of April 2026, Qingdao's automated container terminal, operated by Shandong Port Group, has set world productivity records 13 times. This facility utilizes automated guided vehicles (AGVs), robotic cranes, and AI-driven scheduling systems. Machine learning optimizes container placement in real time, with in-house systems reducing stacking turnover by 5.14%. The terminal's overall operational efficiency is 30% higher than traditional ports.",
+        "China is the leading nation in automated terminal development, with 60 such facilities as of January 2025 and a target of 90 by 2030. The country is actively exporting its automated port technology and supporting infrastructure development in other nations. COSCO Shipping's Xiamen Ocean Gate terminal, operational by July 2026, is notable for its fully independent intellectual property in automated cranes, AGVs, and unmanned trucks.",
+        "While hardware export is common, China is also exporting its terminal operating systems to ports in Brazil, Sri Lanka, Greece, Italy, and Turkey. Recent hardware additions include Kalmar hybrid automatic container carriers received by Victoria International Container Terminal in Melbourne in May 2026. The widespread adoption and continuous improvement in operational metrics confirm the technology's maturity."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "1993",
+          "event": "ECT's Delta Terminal in Rotterdam ran a fleet of 58 Gottwald AGVs between quay cranes and yard cranes, the first automated container terminal in real operation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hhla.de/en/magazine/agv-development",
+            "title": "A career review of AGVs: technology takes over ports"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1993",
+          "event": "ECT Delta Terminal in Rotterdam began commercial operation with a fleet of 58 Gottwald AGVs under central control, the first automated container terminal.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hhla.de/en/magazine/agv-development",
+            "title": "A career review of AGVs: technology takes over ports"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-01-08",
+          "event": "China's Ministry of Transport reported 52 automated container and dry bulk terminals built, with the number built and under construction the highest in the world.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.people.cn/n3/2025/0108/c90000-20263311.html",
+            "title": "China ranks first globally in number of intelligent ports"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "The Race for Smart Ports",
+          "verdict": "persisted",
+          "about": {
+            "title": "The Race for Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-589"
+        },
+        {
+          "year": 2024,
+          "statement": "The congestion at ports that arose during the pandemic has begun to ease, but concerns about the future have companies looking for new shipping routes, new devices for monitoring congestion, new smart technology implementation, and new ways to expedite loading and unloading.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-672"
+        },
+        {
+          "year": 2025,
+          "statement": "Smart ports leverage advanced technologies to enhance operational efficiency, supply chain integration, and environmental sustainability.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-653"
+        }
+      ]
+    },
     "tech:industrial-carbon-capture-utilization-and-storage-ccus-b4571c02-3eae-4a98-8ee6-6692dc7395e1": {
       "level": 7,
       "explainer": "carbon-capture-utilisation-and-storage",
@@ -6110,118 +7044,6 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-483"
-        }
-      ]
-    },
-    "tech:fully-automated-ports-07bf82a8-30c9-406f-9104-9ad1d418ff06": {
-      "level": 9,
-      "explainer": "smart-ports-and-automated-terminals",
-      "explainer_text": {
-        "headline": "One software system directs every move, from the ship to a chosen slot in the stack.",
-        "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
-      },
-      "description": [
-        "As of April 2026, Qingdao's automated container terminal, operated by Shandong Port Group, has set world productivity records 13 times. This facility utilizes automated guided vehicles (AGVs), robotic cranes, and AI-driven scheduling systems. Machine learning optimizes container placement in real time, with in-house systems reducing stacking turnover by 5.14%. The terminal's overall operational efficiency is 30% higher than traditional ports.",
-        "China is the leading nation in automated terminal development, with 60 such facilities as of January 2025 and a target of 90 by 2030. The country is actively exporting its automated port technology and supporting infrastructure development in other nations. COSCO Shipping's Xiamen Ocean Gate terminal, operational by July 2026, is notable for its fully independent intellectual property in automated cranes, AGVs, and unmanned trucks.",
-        "While hardware export is common, China is also exporting its terminal operating systems to ports in Brazil, Sri Lanka, Greece, Italy, and Turkey. Recent hardware additions include Kalmar hybrid automatic container carriers received by Victoria International Container Terminal in Melbourne in May 2026. The widespread adoption and continuous improvement in operational metrics confirm the technology's maturity."
-      ],
-      "history": [
-        {
-          "level": 7,
-          "reached_on": "1993",
-          "event": "ECT's Delta Terminal in Rotterdam ran a fleet of 58 Gottwald AGVs between quay cranes and yard cranes, the first automated container terminal in real operation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://hhla.de/en/magazine/agv-development",
-            "title": "A career review of AGVs: technology takes over ports"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1993",
-          "event": "ECT Delta Terminal in Rotterdam began commercial operation with a fleet of 58 Gottwald AGVs under central control, the first automated container terminal.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://hhla.de/en/magazine/agv-development",
-            "title": "A career review of AGVs: technology takes over ports"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-01-08",
-          "event": "China's Ministry of Transport reported 52 automated container and dry bulk terminals built, with the number built and under construction the highest in the world.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.people.cn/n3/2025/0108/c90000-20263311.html",
-            "title": "China ranks first globally in number of intelligent ports"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "The Race for Smart Ports",
-          "verdict": "persisted",
-          "about": {
-            "title": "The Race for Smart Ports",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-589"
-        },
-        {
-          "year": 2024,
-          "statement": "The congestion at ports that arose during the pandemic has begun to ease, but concerns about the future have companies looking for new shipping routes, new devices for monitoring congestion, new smart technology implementation, and new ways to expedite loading and unloading.",
-          "verdict": null,
-          "about": {
-            "title": "Smart Ports",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-672"
-        },
-        {
-          "year": 2025,
-          "statement": "Smart ports leverage advanced technologies to enhance operational efficiency, supply chain integration, and environmental sustainability.",
-          "verdict": null,
-          "about": {
-            "title": "Smart Ports",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-653"
-        }
-      ]
-    },
-    "tech:maritime-domain-awareness-c3c69678-72ff-4cc1-bca4-7a3d33d971b3": {
-      "level": 7,
-      "explainer": "maritime-domain-awareness",
-      "explainer_text": {
-        "headline": "A ship with its transponder off can still show up on satellite radar.",
-        "caption": "Comparing radar contacts with AIS broadcasts picks out the silent vessel, so agencies can send assets to it instead of relying on broad patrols."
-      },
-      "description": [
-        "Maritime Domain Awareness (MDA) technology unifies data from space-based platforms, maritime sensors, automatic identification systems (AIS), radar networks, and artificial intelligence to create a comprehensive view of maritime activity. Satellite synthetic aperture radar and electro-optical imaging offer wide-area surveillance, capable of detecting vessels in all weather conditions, day or night. Surface-based radar installations monitor coastal zones and critical chokepoints, while AIS transponders broadcast position and identity data from commercial vessels. Machine learning algorithms process these disparate data streams to identify patterns, anomalies, and potential threats.",
-        "This comprehensive awareness is crucial for addressing challenges such as illegal, unreported, and unregulated (IUU) fishing, which significantly depletes marine resources and undermines fisheries management. As of 2026, a substantial portion of industrial fishing vessels remain difficult to track publicly. Furthermore, persistent surveillance is vital for managing territorial disputes in contested waters. Continuous monitoring allows agencies to deploy assets reactively to detected threats, optimizing resource allocation compared to broad patrol strategies.",
-        "Several nations, including Quad partners, have now implemented integrated MDA systems. The synergy of multiple sensor types enhances detection capabilities beyond single-method approaches, compensating for issues like AIS disabling or satellite detection gaps. These advanced MDA capabilities are increasingly recognized as fundamental components of national security infrastructure."
-      ],
-      "history": [
-        {
-          "level": 5,
-          "reached_on": "2005-02",
-          "event": "The US Coast Guard tested the Hawkeye command and control platform, which fuses shore-based and at-sea sensor data, at four ports: Charleston, Miami, Newport News and San Diego.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://route-fifty.com/digital-government/2005/02/it-systems-paint-detailed-picture-of-us-waterways/305353",
-            "title": "IT systems paint detailed picture of U.S. waterways"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2006-06",
-          "event": "Hampton Roads Joint Harbor Operations Center, run jointly by the US Coast Guard and US Navy, tested BAE Systems SeeCoast, which fuses radar tracks, video and AIS. The centre opened on 2006-03-24 per MarineLink, which I could not open.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://route-fifty.com/digital-government/2006/06/dhs-special-report-coast-guard-fine-tunes-its-harbor-watch/289588",
-            "title": "DHS Special Report | Coast Guard Fine-Tunes Its Harbor Watch"
-          }
         }
       ]
     }
