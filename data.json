@@ -2144,7 +2144,7 @@
       "canonical_title": "Maritime Domain Awareness",
       "canonical_summary": "Integrated surveillance systems tracking vessel movements and activities across strategic waters",
       "collection_label": null,
-      "metric1": 7,
+      "metric1": 8,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:maritime-domain-awareness-796ced63-67ca-47cf-a987-26423461bbc1",
@@ -3534,7 +3534,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-30T23:08:51.771Z",
+  "built_at": "2026-12-31T09:55:41.216Z",
   "implications": [
     {
       "id": "imp-ammonia-trials-validation",
@@ -3574,7 +3574,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Crossing 4,000 monthly bunker calls tightens anchorage capacity and increases the operational urgency of digitalPORT@SG just-in-time scheduling.",
-      "belief_delta": "Previously assumed Singapore's anchorages had ample headroom for record fuel volumes; breaching 4,000 monthly bunker calls shifts just-in-time scheduling from an efficiency upgrade to a capacity necessity.",
+      "belief_delta": "Breaching 4,000 monthly bunker calls shifts just-in-time scheduling from an efficiency upgrade to a capacity necessity.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3589,7 +3589,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Up to S$250,000 per electric vessel narrows the upfront cost gap and accelerates bankable charging demand at Singapore piers.",
-      "belief_delta": "Previously viewed harbour craft electrification as stalled by a vessel-versus-charger chicken-and-egg deadlock; up to S$250,000 per vessel under EASE creates bankable early demand for pier charging.",
+      "belief_delta": "Up to S$250,000 per vessel under EASE creates bankable early demand for pier charging.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3663,7 +3663,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "A Q1 2027 return to Suez Canal transits could normalize Asia-Europe sailing times and ease peak anchorage bunching while moderating Cape-diversion bunker spikes.",
-      "belief_delta": "Previously planned for extended Cape of Good Hope routings to sustain elevated Singapore bunker stems; Hapag-Lloyd's Q1 2027 Suez target could normalize sailing times and moderate diversion-driven fuel spikes.",
+      "belief_delta": "Hapag-Lloyd's Q1 2027 Suez target could normalize sailing times and moderate diversion-driven fuel spikes.",
       "time_horizon": "0-12m",
       "confidence": "medium",
       "status": "accepted"
@@ -3678,7 +3678,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Persistent Hormuz disruption sustains elevated energy-trade rerouting and irregular bunker call spikes in Singapore waters.",
-      "belief_delta": "Previously expected Gulf energy-shipping disruptions to fade before year-end; persistent Strait of Hormuz friction confirms irregular bunker spikes and rerouting will extend into 2027.",
+      "belief_delta": "Traffic through the Strait of Hormuz was still not normal in December 2026, so demand for ship fuel keeps swinging.",
       "time_horizon": "0-12m",
       "confidence": "medium",
       "status": "accepted"
@@ -3693,7 +3693,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Another one-year IMO Net-Zero Framework delay removes near-term global carbon-price tailwinds, leaving green corridors and regional rules to carry early fuel demand.",
-      "belief_delta": "Previously anticipated a global IMO carbon price would accelerate alternative-fuel adoption from 2027; MEPC 85 adjournment leaves bilateral green corridors to carry commercial fuel demand alone.",
+      "belief_delta": "MEPC 85 adjournment leaves bilateral green corridors to carry commercial fuel demand alone.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3722,7 +3722,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Retaining #1 Leading Maritime City reinforces Singapore's ability to attract shipping groups and green-fuel suppliers despite global trade fragmentation.",
-      "belief_delta": "Previously worried trade fragmentation could erode Singapore's maritime hub primacy; a seventh straight #1 Leading Maritime City ranking confirms durable ecosystem pull across finance, law, and bunkering.",
+      "belief_delta": "Singapore ranks first among maritime cities for the seventh edition in a row.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3766,7 +3766,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "Statutory cybersecurity powers over port IT/OT systems and autonomous craft raise compliance requirements while enabling safe commercial autonomy.",
-      "belief_delta": "Previously governed maritime cybersecurity and autonomous craft through guidelines and sandboxes; the MPA (Amendment) Bill 2026 establishes binding statutory powers over port IT/OT and autonomous operations.",
+      "belief_delta": "The MPA (Amendment) Bill 2026 establishes binding statutory powers over port IT/OT and autonomous operations.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3837,7 +3837,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Dedicated Ro-Ro vehicle transhipment capacity with MOL diversifies Singapore's cargo base beyond pure container relay.",
-      "belief_delta": "Previously viewed PSA Singapore's growth almost exclusively through container transshipment; launching a joint-venture Ro-Ro terminal with MOL anchors a dedicated Southeast Asian automotive relay hub.",
+      "belief_delta": "Launching a joint-venture Ro-Ro terminal with MOL anchors a dedicated Southeast Asian automotive relay hub.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3909,7 +3909,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Breaking ground on 21 deep-water Phase Two berths locks in post-2028 automated mega-vessel capacity toward the 65M TEU master plan.",
-      "belief_delta": "Previously treated post-2028 Tuas capacity expansion as a planning horizon; breaking ground on 21 deep-water Phase Two berths commits capital and schedule toward the 65M TEU master plan.",
+      "belief_delta": "Breaking ground on 21 deep-water Phase Two berths commits capital and schedule toward the 65M TEU master plan.",
       "time_horizon": "3-5y",
       "confidence": "high",
       "status": "accepted"
@@ -3925,7 +3925,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Completing Finger 3 northern berths reclamation de-risks the 2027 city-terminal relocation and expands automated deep-water capacity.",
-      "belief_delta": "Previously saw schedule risk in closing legacy city terminals on time in 2027; completing Finger 3 northern berths reclamation materially de-risks the physical handover.",
+      "belief_delta": "Completing Finger 3 northern berths reclamation materially de-risks the physical handover.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3940,7 +3940,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Direct alignment with U.S. bioethanol producers broadens Singapore's scalable low-carbon fuel supply options beyond constrained green methanol.",
-      "belief_delta": "Previously framed Singapore's low-carbon marine fuel roadmap almost entirely around methanol, LNG, and ammonia; partnering with U.S. bioethanol producers opens a scalable fourth fuel pathway.",
+      "belief_delta": "Partnering with U.S. bioethanol producers opens a scalable fourth fuel pathway.",
       "time_horizon": "1-3y",
       "confidence": "medium",
       "status": "accepted"
@@ -3953,7 +3953,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:singapore-port",
-    "checked_at": "2026-12-30T23:08:51.715Z",
+    "checked_at": "2026-12-31T09:55:41.158Z",
     "gaps": [
       {
         "kind": "unlinked_challenge",
@@ -4081,6 +4081,9 @@
         "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
       },
       "description": [
+        "It works in realistic test conditions.",
+        "Too early: Cost, Rules.",
+        "No record yet: Adoption, Fiction, Dependencies.",
         "The software collects posts and articles from social networks, messaging apps, news outlets and forums. Network analysis finds accounts that post in step, and language processing traces how a narrative spreads. Machine learning models flag activity that looks inauthentic, which separates orchestrated campaigns from ordinary public discussion.",
         "Defense and government teams use these tools to spot an influence operation before its narrative takes hold, then plan counter-messaging. One approach, called prebunking, shows people a weakened form of a manipulation technique in advance so that they recognize it later."
       ],
@@ -4138,13 +4141,15 @@
       ]
     },
     "tech:maritime-domain-awareness-796ced63-67ca-47cf-a987-26423461bbc1": {
-      "level": 7,
+      "level": 8,
       "explainer": "maritime-domain-awareness",
       "explainer_text": {
         "headline": "A ship with its transponder off can still show up on satellite radar.",
         "caption": "Comparing radar contacts with AIS broadcasts picks out the silent vessel, so agencies can send assets to it instead of relying on broad patrols."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A maritime awareness system takes in satellite radar and images, coastal radar and the identity and position that ships broadcast by transponder. Machine learning merges these streams and flags unusual behavior. A radar contact with no matching broadcast points to a vessel that has switched its transponder off.",
         "The aim is to direct patrols toward illegal fishing, smuggling or threats to undersea cables, instead of sweeping broad areas. A satellite sees a place only while passing over it, so ships can move unseen between passes."
       ],
@@ -4208,6 +4213,16 @@
             "url": "https://route-fifty.com/digital-government/2006/06/dhs-special-report-coast-guard-fine-tunes-its-harbor-watch/289588",
             "title": "DHS Special Report | Coast Guard Fine-Tunes Its Harbor Watch"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "2009-06-10",
+          "event": "The Maritime and Port Authority of Singapore awarded Kongsberg Norcontrol IT a contract for a maritime surveillance system covering the Singapore Strait and the approaches to Singapore Port.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.kongsberg.com/news/news-archive/2009/contract-for-coastal-and-port-surveillance-system-for-singapore/",
+            "title": "Contract for coastal and port surveillance system for Singapore"
+          }
         }
       ]
     },
@@ -4219,6 +4234,8 @@
         "caption": "Teams can focus on the critical exceptions, which speeds up resolution and reduces costly delays."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
         "A control tower collects data from transport, warehouse and business software, and from sensors on the goods and vehicles. It combines these feeds into one picture across carriers and modes of transport. Using past data and outside factors, it predicts arrival times and marks shipments that are likely to be disrupted.",
         "Logistics teams use the flags to act on exceptions before a delay spreads, for example by rerouting a shipment or moving inventory. This replaces checking separate systems one by one and reacting after something has gone wrong."
       ],
@@ -4273,6 +4290,8 @@
         "caption": "Shippers get instant quotes, and smart contracts automate booking, payment and documents."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "A freight marketplace pools the loads that shippers post with the capacity that carriers offer. Its algorithm pairs them by route, timing and cargo details, and quotes a rate that follows supply and demand. Smart contracts, which are programs that carry out agreed terms, then automate booking, payment and documents.",
         "The job is to find capacity and show prices quickly, without a traditional broker arranging each shipment. Smaller carriers can reach more customers this way and spend less effort on paperwork."
       ],
@@ -4337,6 +4356,8 @@
         "caption": "Software coordinates storage, transport and picking around the clock, though current sites often keep a small crew for exceptions and maintenance."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Automated storage and retrieval systems hold goods in dense racks and fetch them on request. Autonomous mobile robots carry the goods between stations, using sensors and maps of the building to navigate, and robotic arms pick individual items. AI software coordinates these machines and adjusts their tasks as live data about orders and inventory arrives.",
         "Such a site, often called a dark warehouse, is meant to fill orders around the clock and fit more stock into less floor space. Goods travel to the picking point, so nobody has to walk the aisles to collect them."
       ],
@@ -4423,6 +4444,8 @@
         "caption": "Teams can test other routes and find single points of failure while the real network keeps running."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A supply chain digital twin draws data from connected sensors and from business software that manages resources, warehouses and transport. That data keeps a model of the network, from raw materials to retail, in step with operations. Planners can then change conditions in the model, such as closing a port, and study the effects.",
         "Teams use the model to test disruptions and sourcing choices in advance and to find single points of failure. Departments also gain a shared view of the network. Full visibility is limited by the difficulty of connecting data across many separate partners."
       ],
@@ -4569,6 +4592,8 @@
         "caption": "Auditors can trace each tonne from issuance to retirement."
       },
       "description": [
+        "A prototype works in real conditions, and use is still limited to pilots: 3 approved dMRV pilot projects.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A verification layer gathers data from business software, field sensors, drone images and satellite feeds. Each measurement is logged with a cryptographic signature, and AI checks look for anomalies and double counting. Smart contracts or tamper-proof registries then record who held each credit or certificate.",
         "Auditors use the record to trace each tonne of carbon from issuance to retirement. The system serves carbon projects, corporate emissions claims and national greenhouse gas inventories, and replaces much of the manual work of compiling evidence."
       ],
@@ -4645,6 +4670,8 @@
         "caption": "Latency falls from over 600 ms in geostationary systems to as low as 20 to 40 ms, including for remote and mobile users."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Fiction.",
         "Hundreds or thousands of small satellites share the work of covering the ground. In broadband fleets, they relay data between user terminals and ground stations. Laser links can pass data directly from satellite to satellite, forming a mesh that needs fewer ground stations.",
         "Flying low shortens the signal path, so delay is far lower than with satellites in geostationary orbit. That serves remote areas, ships and aircraft where fiber or cellular networks do not reach. Adding satellites has a limit: in crowded fleets, signals can interfere with one another and degrade communication."
       ],
@@ -4791,6 +4818,8 @@
         "caption": "One chipset can talk to ground stations and to orbit, which extends coverage to places without towers."
       },
       "description": [
+        "It works in real use, and early adopters use it.",
+        "No record yet: Cost, Barriers, Fiction.",
         "A non-terrestrial link adapts the 5G radio interface to reach satellites. Signals take much longer to arrive, and satellite motion shifts their frequency, so the system adjusts timing and corrects the shift. The satellite either relays signals to the ground or carries the base station on board.",
         "One device chipset can then use towers or satellites, bringing connectivity and messaging to oceans, remote regions and disaster areas without a separate satellite service. Distance is the built-in limit, since a signal to orbit takes far longer than one to a nearby tower."
       ],
@@ -4875,6 +4904,8 @@
         "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 13% of surveyed industrial organizations.",
+        "No record yet: Cost, Dependencies.",
         "The platform watches IT networks and operational technology, the systems that control physical processes, such as industrial control equipment. Machine learning models look for anomalies and attack patterns, and link events on one side with events on the other. The platform then coordinates a response across both, which it can automate.",
         "It catches attacks that pass from digital systems into machinery, and it weighs physical consequences that ordinary IT security does not. The built-in constraint is that a response acts on a running process, so the wrong action can itself compromise safety."
       ],
@@ -4971,6 +5002,8 @@
         "caption": "The result is lower-carbon ammonia that can store renewable energy and carry it in international trade."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Adoption, Fiction.",
         "An electrolyzer uses renewable power to split water and release hydrogen. A separate unit extracts nitrogen from air. The Haber-Bosch process then combines the two gases into ammonia in a synthesis loop, which can be designed to adjust as the power supply varies.",
         "The product can serve as fertilizer feedstock, ship fuel or a way to store and ship renewable energy, with much lower carbon emissions than the usual route. Ammonia is toxic, so storing, moving and burning it requires strict safety handling."
       ],
@@ -5018,13 +5051,15 @@
       ]
     },
     "tech:maritime-domain-awareness-c3c69678-72ff-4cc1-bca4-7a3d33d971b3": {
-      "level": 7,
+      "level": 8,
       "explainer": "maritime-domain-awareness",
       "explainer_text": {
         "headline": "A ship with its transponder off can still show up on satellite radar.",
         "caption": "Comparing radar contacts with AIS broadcasts picks out the silent vessel, so agencies can send assets to it instead of relying on broad patrols."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A maritime awareness system takes in satellite radar and images, coastal radar and the identity and position that ships broadcast by transponder. Machine learning merges these streams and flags unusual behavior. A radar contact with no matching broadcast points to a vessel that has switched its transponder off.",
         "The aim is to direct patrols toward illegal fishing, smuggling or threats to undersea cables, instead of sweeping broad areas. A satellite sees a place only while passing over it, so ships can move unseen between passes."
       ],
@@ -5088,6 +5123,16 @@
             "url": "https://route-fifty.com/digital-government/2006/06/dhs-special-report-coast-guard-fine-tunes-its-harbor-watch/289588",
             "title": "DHS Special Report | Coast Guard Fine-Tunes Its Harbor Watch"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "2009-06-10",
+          "event": "The Maritime and Port Authority of Singapore awarded Kongsberg Norcontrol IT a contract for a maritime surveillance system covering the Singapore Strait and the approaches to Singapore Port.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.kongsberg.com/news/news-archive/2009/contract-for-coastal-and-port-surveillance-system-for-singapore/",
+            "title": "Contract for coastal and port surveillance system for Singapore"
+          }
         }
       ]
     },
@@ -5099,6 +5144,8 @@
         "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 4.8% of full container terminal facilities worldwide.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A terminal operating system plans and directs each container move from the ship to a chosen slot in the stack. Automated cranes lift the boxes, and driverless vehicles carry them between quay and yard. Sensors, computer vision and machine learning help place containers, adjust the work and predict when equipment needs maintenance.",
         "Automated terminals are for moving more containers and cutting the time ships spend at berth. Unlike manual operations, the machines can work continuously without shift changes, and the software can assign berths ahead of a ship's arrival."
       ],
@@ -5185,6 +5232,8 @@
         "caption": "Teams can test other routes and find single points of failure while the real network keeps running."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A supply chain digital twin draws data from connected sensors and from business software that manages resources, warehouses and transport. That data keeps a model of the network, from raw materials to retail, in step with operations. Planners can then change conditions in the model, such as closing a port, and study the effects.",
         "Teams use the model to test disruptions and sourcing choices in advance and to find single points of failure. Departments also gain a shared view of the network. Full visibility is limited by the difficulty of connecting data across many separate partners."
       ],
@@ -5331,6 +5380,8 @@
         "caption": "Emissions factors convert fuel, power and supplier records into a ledger with an audit-ready trail for regulatory reporting."
       },
       "description": [
+        "It works in real use, and it is the standard choice: 66.7% of global corporate market capitalization.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A carbon accounting platform collects utility bills, fuel purchases, supplier spending and meter readings from business systems. It multiplies these activity records by emissions factors, which state how much gas a unit of each activity releases. Suppliers can add their own measurements through surveys or data links. The results go into a ledger that auditors can trace back to the source records.",
         "Companies use the ledger to report emissions, plan reductions and test how an efficiency project or material swap affects their targets. A figure built from a generic factor is an estimate, so it can miss how a particular supplier actually produces."
       ],
@@ -5402,6 +5453,8 @@
     "tech:insar-ground-motion-monitoring-62bd4319-2839-502b-9ddd-6bf146fbda92": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "InSAR compares radar images of one place, taken at different times from the same position in orbit. A change in the phase of the returned signal shows how far a surface moved toward or away from the satellite. Processing a long series of images picks out stable reflecting points and tracks each one over years.",
         "Authorities can use it to map subsidence and landslides and to watch dams, bridges, railways and buildings across large areas. The radar measures movement only along its line of sight, so it is less sensitive to north-south motion."
       ]
@@ -5414,6 +5467,8 @@
         "caption": "Coverage stays continuous on the move, so operators can manage fleets and monitor equipment in real time."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use: 48% of global active commercial aviation fleet.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "An antenna on the vessel or aircraft connects to satellites in low, medium or geostationary orbit. Aircraft can also use ground stations, and ships can fall back on cellular networks. The system switches between these links according to availability, delay and bandwidth, while electronically steered antennas hold the connection on the move.",
         "Crews and operators use the link to manage fleets, monitor equipment and serve passengers, instead of waiting for information until port or landing. Signals through geostationary satellites travel a long way, which adds a noticeable delay."
       ],
@@ -5545,6 +5600,8 @@
     "tech:onboard-carbon-capture-for-ships-7d38a6bd-68f9-5eb5-8463-9a63c92d4eaa": {
       "level": 8,
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A capture plant treats the exhaust before it reaches the air. One design washes the gas with an amine solvent that binds carbon dioxide. Heating the solvent releases the gas, which is liquefied and held in tanks. Another route uses calcium-based sorbents and keeps the carbon as a solid.",
         "The equipment lets ships that still burn fossil fuel send less carbon dioxide into the air. Its limit is that capture takes energy, so the vessel burns more fuel, and the captured carbon needs a port that can receive it."
       ]
@@ -5557,6 +5614,8 @@
         "caption": "Teams can test other routes and find single points of failure while the real network keeps running."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A supply chain digital twin draws data from connected sensors and from business software that manages resources, warehouses and transport. That data keeps a model of the network, from raw materials to retail, in step with operations. Planners can then change conditions in the model, such as closing a port, and study the effects.",
         "Teams use the model to test disruptions and sourcing choices in advance and to find single points of failure. Departments also gain a shared view of the network. Full visibility is limited by the difficulty of connecting data across many separate partners."
       ],
@@ -5703,6 +5762,8 @@
         "caption": "Singapore is testing autonomous and remotely operated vessels in its strait, a route used by over 1,000 vessels daily."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots: 4 ships.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "The ship's navigation software processes onboard sensor data in real time to plan the route, avoid collisions and respond to weather. Staff at a shore control center supervise the voyage over satellite links and intervene when the onboard systems need help.",
         "The aim is to move cargo with fewer people aboard, or none, whether on short coastal routes or across open ocean."
       ],
@@ -5819,6 +5880,8 @@
         "caption": "Such drones can take parts to offshore platforms and wind turbines as an alternative to helicopter transport."
       },
       "description": [
+        "A full prototype has been shown to work, and use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A heavy-lift cargo drone uses several rotors, or a hybrid airframe design, to raise itself and its load straight off the ground. Electric or hybrid-electric propulsion powers the flight. The aircraft then travels to its destination, which can be dozens or hundreds of kilometers away, and lands without a runway.",
         "These drones move cargo to places without prepared landing strips, for work such as mining, offshore energy and disaster response. Delivering parts to offshore platforms and wind turbines, they offer an alternative to helicopter flights."
       ],
@@ -5905,6 +5968,8 @@
         "caption": "Such drones can take parts to offshore platforms and wind turbines as an alternative to helicopter transport."
       },
       "description": [
+        "A full prototype has been shown to work, and use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A heavy-lift cargo drone uses several rotors, or a hybrid airframe design, to raise itself and its load straight off the ground. Electric or hybrid-electric propulsion powers the flight. The aircraft then travels to its destination, which can be dozens or hundreds of kilometers away, and lands without a runway.",
         "These drones move cargo to places without prepared landing strips, for work such as mining, offshore energy and disaster response. Delivering parts to offshore platforms and wind turbines, they offer an alternative to helicopter flights."
       ],
@@ -5986,9 +6051,39 @@
     "tech:ammonia-fueled-ship-propulsion-5c942288-31b6-4fe9-aceb-002aca2e392f": {
       "level": 8,
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Dual-fuel marine engines burn ammonia together with a small dose of pilot fuel, which starts combustion because ammonia is hard to ignite. Tanks and supply lines carry the toxic fuel to the engine, and safety systems protect the crew. Engine design and exhaust treatment limit the nitrogen oxides and nitrous oxide that combustion can form.",
         "The system gives shipowners a propulsion fuel that releases no carbon dioxide of its own when burned. Its limit lies in the molecule: ammonia is toxic, ignites poorly and burns with a slow flame."
       ]
+    }
+  },
+  "compare_finding": {
+    "text": "Antwerp-Bruges, Hamburg and Jebel Ali receive more ships than in 2019, with less cargo on each.",
+    "line": "Cargo per ship call",
+    "since": 2019,
+    "share": false,
+    "maps": {
+      "netherlands-port-of-rotterdam": {
+        "from": 15.917,
+        "to": 15.644
+      },
+      "belgium-antwerp-bruges": {
+        "from": 14.695,
+        "to": 12.705
+      },
+      "germany-hamburg": {
+        "from": 19.98,
+        "to": 14.593
+      },
+      "singapore-port": {
+        "from": 4.53,
+        "to": 4.66
+      },
+      "uae-jebel-ali": {
+        "from": 34.827,
+        "to": 25.327
+      }
     }
   }
 }
