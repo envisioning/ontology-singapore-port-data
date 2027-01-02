@@ -653,18 +653,113 @@
     "links": [
       {
         "to": "mpa-port-dev",
-        "kind": "developed_by",
+        "kind": "delivers_with",
         "from": "tuas-port"
       },
       {
         "to": "tuas-port",
-        "kind": "delivered_at",
+        "kind": "uses",
+        "from": "off-transshipment"
+      },
+      {
+        "to": "pasir-panjang",
+        "kind": "uses",
+        "from": "off-transshipment"
+      },
+      {
+        "to": "psa-singapore",
+        "kind": "delivers_with",
+        "from": "off-transshipment"
+      },
+      {
+        "to": "cus-liners",
+        "kind": "serves",
+        "from": "off-transshipment"
+      },
+      {
+        "to": "cap-automated-yard",
+        "kind": "made_with",
         "from": "off-transshipment"
       },
       {
         "to": "anchorages-bunker",
-        "kind": "delivered_at",
+        "kind": "uses",
         "from": "off-bunkering"
+      },
+      {
+        "to": "cus-bunker-buyers",
+        "kind": "serves",
+        "from": "off-bunkering"
+      },
+      {
+        "to": "cap-fuel-assurance",
+        "kind": "made_with",
+        "from": "off-bunkering"
+      },
+      {
+        "to": "proc-bunker-licensing",
+        "kind": "made_with",
+        "from": "off-bunkering"
+      },
+      {
+        "to": "ehc-charging-net",
+        "kind": "uses",
+        "from": "off-harbour-craft"
+      },
+      {
+        "to": "ctx-hc-2030",
+        "kind": "constrained_by",
+        "from": "off-harbour-craft"
+      },
+      {
+        "to": "port-of-rotterdam",
+        "kind": "delivers_with",
+        "from": "ch-gdsc"
+      },
+      {
+        "to": "cus-liners",
+        "kind": "serves",
+        "from": "ch-gdsc"
+      },
+      {
+        "to": "tuas-port",
+        "kind": "uses",
+        "from": "cap-automated-yard"
+      },
+      {
+        "to": "psa-singapore",
+        "kind": "delivers_with",
+        "from": "cap-automated-yard"
+      },
+      {
+        "to": "ctx-tr129-tr148",
+        "kind": "constrained_by",
+        "from": "cap-fuel-assurance"
+      },
+      {
+        "to": "mpa-marine-ops",
+        "kind": "performed_by",
+        "from": "proc-bunker-licensing"
+      },
+      {
+        "to": "anchorages-bunker",
+        "kind": "affects",
+        "from": "proc-jit-clearance"
+      },
+      {
+        "to": "mot-singapore",
+        "kind": "operates_for",
+        "from": "mpa"
+      },
+      {
+        "to": "cus-harbour-owners",
+        "kind": "affects",
+        "from": "ctx-hc-2030"
+      },
+      {
+        "to": "off-transshipment",
+        "kind": "affects",
+        "from": "ctx-malacca-strait"
       }
     ]
   },
@@ -1140,6 +1235,7 @@
       "node_id": "off-transshipment",
       "as_of": "2025-12-31",
       "source": "https://tablebuilder.singstat.gov.sg/api/table/tabledata/M650381",
+      "refresh_url": "https://tablebuilder.singstat.gov.sg/api/table/tabledata/M650381",
       "visibility": "public",
       "note": "Singapore Department of Statistics table M650381, total container throughput."
     },
@@ -1689,6 +1785,7 @@
       "node_id": "mpa",
       "as_of": "2025-12-31",
       "source": "https://data.gov.sg/datasets/d_8ab8d71a6bf44097889dd6a3b4258928/view",
+      "refresh_url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_8ab8d71a6bf44097889dd6a3b4258928&limit=40",
       "visibility": "public"
     },
     {
@@ -1831,6 +1928,7 @@
       "node_id": "mpa-marine-ops",
       "as_of": "2025-12-31",
       "source": "https://tablebuilder.singstat.gov.sg/api/table/tabledata/M651381",
+      "refresh_url": "https://tablebuilder.singstat.gov.sg/api/table/tabledata/M651381",
       "visibility": "public",
       "note": "Singapore Department of Statistics table M651381, total number of vessel arrivals."
     }
@@ -3534,7 +3632,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-31T09:55:41.216Z",
+  "built_at": "2027-01-01T13:20:34.520Z",
   "implications": [
     {
       "id": "imp-ammonia-trials-validation",
@@ -3953,7 +4051,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:singapore-port",
-    "checked_at": "2026-12-31T09:55:41.158Z",
+    "checked_at": "2027-01-01T13:20:34.468Z",
     "gaps": [
       {
         "kind": "unlinked_challenge",
@@ -4155,23 +4253,13 @@
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1981-12",
-          "event": "C.L. Bowman and M.S. Murphy of Verac described an architecture for a data fusion system for multisensor, multitarget ocean surveillance.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://search.isc.ac/inventory/49/3043690.htm",
-            "title": "An architecture for fusion of multisensor ocean surveillance data"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "1997-09",
-          "event": "A Naval Postgraduate School thesis tested a multisensor fusion algorithm on real Puget Sound Vessel Traffic Services data; it merged redundant observations of the same vessel.",
-          "confidence": "high",
+          "reached_on": "1980-07-23",
+          "event": "Warren W. Willman of the US Naval Research Laboratory reported numerical tests of an algorithm that correlates and tracks ships for ocean surveillance, using simulated reports from periodic area scans and sporadic independent reports.",
+          "confidence": "low",
           "source": {
-            "url": "https://archive.org/details/DTIC_ADA333476",
-            "title": "A Computationally Efficient and Cost Effective Multisensor Data Fusion Algorithm for the United States Coast Guard Vessel Traffic Services System"
+            "url": "https://archive.org/stream/DTIC_ADA088595/DTIC_ADA088595_djvu.txt",
+            "title": "NRL Report 8423 (DTIC ADA088595)"
           }
         },
         {
@@ -5065,23 +5153,13 @@
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1981-12",
-          "event": "C.L. Bowman and M.S. Murphy of Verac described an architecture for a data fusion system for multisensor, multitarget ocean surveillance.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://search.isc.ac/inventory/49/3043690.htm",
-            "title": "An architecture for fusion of multisensor ocean surveillance data"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "1997-09",
-          "event": "A Naval Postgraduate School thesis tested a multisensor fusion algorithm on real Puget Sound Vessel Traffic Services data; it merged redundant observations of the same vessel.",
-          "confidence": "high",
+          "reached_on": "1980-07-23",
+          "event": "Warren W. Willman of the US Naval Research Laboratory reported numerical tests of an algorithm that correlates and tracks ships for ocean surveillance, using simulated reports from periodic area scans and sporadic independent reports.",
+          "confidence": "low",
           "source": {
-            "url": "https://archive.org/details/DTIC_ADA333476",
-            "title": "A Computationally Efficient and Cost Effective Multisensor Data Fusion Algorithm for the United States Coast Guard Vessel Traffic Services System"
+            "url": "https://archive.org/stream/DTIC_ADA088595/DTIC_ADA088595_djvu.txt",
+            "title": "NRL Report 8423 (DTIC ADA088595)"
           }
         },
         {
@@ -5457,6 +5535,48 @@
         "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "InSAR compares radar images of one place, taken at different times from the same position in orbit. A change in the phase of the returned signal shows how far a surface moved toward or away from the satellite. Processing a long series of images picks out stable reflecting points and tracks each one over years.",
         "Authorities can use it to map subsidence and landslides and to watch dams, bridges, railways and buildings across large areas. The radar measures movement only along its line of sight, so it is less sensitive to north-south motion."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1990-01-26",
+          "event": "JPL researchers filed a patent reporting that repeat Seasat radar images of California's Imperial Valley revealed small surface height changes, attributed to swelling clays and checked against irrigation records.",
+          "confidence": "high",
+          "source": {
+            "url": "https://patents.google.com/patent/US4975704",
+            "title": "US4975704A: Method for detecting surface motions and mapping small terrestrial or planetary surface deformations with synthetic aperture radar"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1997",
+          "event": "Massonnet, Holzer and Vadon used ERS-1 interferometry to map subsidence at the East Mesa geothermal field in California, in agreement with sparse levelling data.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.usgs.gov/publications/land-subsidence-caused-east-mesa-geothermal-field-california-observed-using-sar",
+            "title": "Land subsidence caused by the East Mesa geothermal field, California, observed using SAR interferometry"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1998",
+          "event": "A USGS-led team produced satellite radar maps of land subsidence across the Antelope Valley groundwater basin in California and tested them against borehole extensometer data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.usgs.gov/publications/detection-aquifer-system-compaction-and-land-subsidence-using-interferometric",
+            "title": "Detection of aquifer system compaction and land subsidence using interferometric synthetic aperture radar, Antelope Valley, Mojave Desert, California"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2000",
+          "event": "Tele-Rilevamento Europa (TRE) was set up in Milan as a Politecnico di Milano spin-off to sell the PSInSAR ground motion measurement technique.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://eomag.eu/tre-15-years-of-expertise-in-insar-technology/",
+            "title": "TRE: 15 years of expertise in InSAR technology"
+          }
+        }
       ]
     },
     "tech:maritime-aviation-connectivity-80bbb7cd-b8d5-4243-95d6-45782eba6fc7": {
@@ -5604,6 +5724,48 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A capture plant treats the exhaust before it reaches the air. One design washes the gas with an amine solvent that binds carbon dioxide. Heating the solvent releases the gas, which is liquefied and held in tanks. Another route uses calcium-based sorbents and keeps the carbon as a solid.",
         "The equipment lets ships that still burn fossil fuel send less carbon dioxide into the air. Its limit is that capture takes energy, so the vessel burns more fuel, and the captured carbon needs a port that can receive it."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2013-02-12",
+          "event": "DNV and Process Systems Enterprise published a concept design for capturing CO2 from ship exhaust, liquefying it and storing it on board until the ship reaches port.",
+          "confidence": "high",
+          "source": {
+            "url": "https://gcaptain.com/dnv-unveils-concept-design-for-shipboard-carbon-capture-system/",
+            "title": "DNV Unveils Shipboard Carbon Capture System"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2014-10-23",
+          "event": "Peilin Zhou and Haibin Wang of the University of Strathclyde reported that a laboratory CO2 absorption experiment showed that carbon from ship exhaust could be solidified for storage on board.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://strathprints.strath.ac.uk/id/eprint/58068",
+            "title": "CFD simulations of absorption reaction in carbon solidification processes"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2021-10",
+          "event": "Value Maritime equipped Visser Shipping's vessel Nordica with its CO2 capture module, which stores the captured CO2 on board for unloading in port.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.freightwaves.com/news/scrubber-alternative-can-now-capture-carbon-emissions-on-vessels",
+            "title": "Scrubber alternative can now capture carbon emissions on vessels"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2025-05-07",
+          "event": "Wärtsilä made its onboard carbon capture system commercially available to shipowners after a full-scale installation on Solvang's gas carrier Clipper Eris.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.wartsila.com/media/news/07-05-2025-wartsila-launches-carbon-capture-solution-to-shipping-market-after-world-first-full-scale-installation-success-3582634",
+            "title": null
+          }
+        }
       ]
     },
     "tech:digital-supply-chain-twins-174f21c0-52a9-4338-9d2c-3106cb4c33c0": {
@@ -5872,6 +6034,77 @@
         }
       ]
     },
+    "tech:ammonia-fueled-ship-propulsion-5c942288-31b6-4fe9-aceb-002aca2e392f": {
+      "level": 8,
+      "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
+        "Dual-fuel marine engines burn ammonia together with a small dose of pilot fuel, which starts combustion because ammonia is hard to ignite. Tanks and supply lines carry the toxic fuel to the engine, and safety systems protect the crew. Engine design and exhaust treatment limit the nitrogen oxides and nitrous oxide that combustion can form.",
+        "The system gives shipowners a propulsion fuel that releases no carbon dioxide of its own when burned. Its limit lies in the molecule: ammonia is toxic, ignites poorly and burns with a slow flame."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1922",
+          "event": "Albert Greville White published measurements of the limits within which flame spreads through mixtures of ammonia with air and oxygen.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://zenodo.org/record/1621813",
+            "title": "CCII.—Limits for the propagation of flame at various temperatures in mixtures of ammonia with air and oxygen"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2021-07-14",
+          "event": "Wärtsilä reported that a test engine in its engine laboratory ran well on fuel with 70% ammonia at a typical marine load range.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.wartsila.com/media/news/14-07-2021-wartsila-launches-major-test-programme-towards-carbon-free-solutions-with-hydrogen-and-ammonia-2953362",
+            "title": "Wärtsilä launches major test programme towards carbon-free solutions with hydrogen and ammonia"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2023-04",
+          "event": "IHI Power Systems began operating a four-stroke marine engine on ammonia at its Ota plant, testing it together with fuel supply and exhaust aftertreatment systems.",
+          "confidence": "high",
+          "source": {
+            "url": "https://nyk.com/english/news/2023/20230516_01.html",
+            "title": "Maritime consortium successfully completes ammonia co-firing test"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2024-03",
+          "event": "Fortescue trialled the Fortescue Green Pioneer, with engines converted to burn ammonia with diesel, in the Port of Singapore.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.mpa.gov.sg/media-centre/details/world-s-first-use-of-ammonia-as-a-marine-fuel-in-a-dual-fuelled-ammonia-powered-vessel-in-the-port-of-singapore",
+            "title": "World's First Use of Ammonia as a Marine Fuel in a Dual-Fuelled Ammonia-Powered Vessel in the Port of Singapore"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2024-08",
+          "event": "NYK and IHI Power Systems completed the ammonia-fueled tugboat Sakigake, which Shin-Nippon Kaiyosha put into tug work in Tokyo Bay for a three-month demonstration.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.nyk.com/english/news/2025/20250328_02.html",
+            "title": null
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2026-01",
+          "event": "WinGD completed type approval and factory acceptance testing of its ammonia-fueled two-stroke marine engine, witnessed by Lloyd's Register.",
+          "confidence": "high",
+          "source": {
+            "url": "https://marinelink.com/news/wingd-hhi-complete-landmark-approval-536141",
+            "title": "WinGD, HHI complete landmark approval"
+          }
+        }
+      ]
+    },
     "tech:heavy-lift-cargo-drones-afbb555c-8cd4-430e-ba5c-1ebc51ca542d": {
       "level": 6,
       "explainer": "heavy-lift-cargo-drones",
@@ -6046,15 +6279,6 @@
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-414"
         }
-      ]
-    },
-    "tech:ammonia-fueled-ship-propulsion-5c942288-31b6-4fe9-aceb-002aca2e392f": {
-      "level": 8,
-      "description": [
-        "It works in real use.",
-        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
-        "Dual-fuel marine engines burn ammonia together with a small dose of pilot fuel, which starts combustion because ammonia is hard to ignite. Tanks and supply lines carry the toxic fuel to the engine, and safety systems protect the crew. Engine design and exhaust treatment limit the nitrogen oxides and nitrous oxide that combustion can form.",
-        "The system gives shipowners a propulsion fuel that releases no carbon dioxide of its own when burned. Its limit lies in the molecule: ammonia is toxic, ignites poorly and burns with a slow flame."
       ]
     }
   },
